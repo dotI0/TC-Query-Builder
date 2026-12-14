@@ -1,4 +1,4 @@
-# SPP-Legion-V2-Query-Builder (Alpha)
+# TC-Query-Builder (Alpha)
 
 Tutorials and further information are available in the Wiki tab.  
 [Wiki](https://github.com/dotI0/SPP-Legion-V2-Query-Builder/wiki)
